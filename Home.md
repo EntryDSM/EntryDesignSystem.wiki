@@ -1,3 +1,3 @@
-# Welcome to the EntryDesignSystem wiki!
+# 레포 디자인 시스템 Wiki입니다.
 
-## 레포 디자인 시스템 Wiki입니다.
+코드 스타일, 코드 구조, 아이디어 등을 기록하고 있습니다.
